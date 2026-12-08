@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Areesha Shareef Portfolio</title>
+<meta name="description" content="Areesha Shareef, MERN stack developer from Lahore. React, Node, Express, MySQL and MongoDB projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top">areesha<b>.</b>dev</a>
+    <ul>
+      <li><a href="#work">Projects</a></li>
+      <li><a href="#stack">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+    </ul>
+    <a class="hire" href="#contact">Hire me</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="where tag"><span class="dot"></span> Lahore, Pakistan · open to junior roles</div>
+      <h1>Areesha<br>Shareef<em>.</em></h1>
+      <p class="lead">I am a MERN stack developer. I build full stack web apps with React on the front, Node and Express behind it, and MySQL or MongoDB underneath. I finished my internship at Ebryx and I am looking for a Junior Full Stack Developer role.</p>
+      <div class="cta">
+        <a class="btn primary" href="#work">See my projects</a>
+        <a class="btn" href="https://github.com/Areesha31">GitHub profile</a>
+      </div>
+    </div>
+    <div class="resp" aria-label="Short profile shown as an API response">
+      <div class="bar"><span>GET /api/developer/areesha</span><span class="ok">200 OK</span></div>
+      <pre>{
+  <span class="k">"role"</span>: <span class="s">"Full Stack Developer"</span>,
+  <span class="k">"stack"</span>: [<span class="s">"React"</span>, <span class="s">"Node"</span>,
+            <span class="s">"Express"</span>, <span class="s">"MongoDB"</span>, <span class="s">"MySQL"</span>],
+  <span class="k">"auth"</span>: <span class="s">"JWT"</span>,
+  <span class="k">"projects"</span>: 9,
+  <span class="k">"internships"</span>: 2,
+  <span class="k">"languages"</span>: [<span class="s">"English"</span>, <span class="s">"Urdu"</span>],
+  <span class="k">"available"</span>: true<span class="caret"></span>
+}</pre>
+    </div>
+  </div>
+</section>
+
+<section class="strip" aria-label="Quick facts">
+  <div class="wrap">
+    <div class="i"><b>9</b><span>projects on GitHub</span></div>
+    <div class="i"><b>2</b><span>internships completed</span></div>
+    <div class="i"><b>2</b><span>databases: MySQL, MongoDB</span></div>
+    <div class="i"><b>6</b><span>live sites on Vercel</span></div>
+  </div>
+</section>
+
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="sec-head"><h2>About</h2><span class="tag">/about</span></div>
+    <div class="about">
+      <p class="big">I like turning an idea into something people can <mark>click, log into and use</mark>, from the database table to the button.</p>
+      <div>
+        <p>I am a MERN stack developer with hands-on internship experience in building and deploying full stack web applications. I work with React.js, Node.js, Express.js and REST APIs, and I have used both MySQL and MongoDB.</p>
+        <p>I know the basics of JWT authentication, Git and GitHub workflows, and working in an Agile team with code reviews and sprint meetings. I test my APIs in Postman and deploy my projects on Vercel.</p>
+        <p>I am looking for a Junior Full Stack Developer role where I can build scalable, user-focused web applications and keep learning from a good team.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sec-head"><h2>Projects</h2><span class="tag">/projects?limit=9</span></div>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="chip" type="button" data-f="all" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-f="fullstack" aria-pressed="false">Full stack</button>
+      <button class="chip" type="button" data-f="react" aria-pressed="false">React</button>
+      <button class="chip" type="button" data-f="web" aria-pressed="false">HTML, CSS, JS</button>
+    </div>
+
+    <div class="grid">
+      <article class="card" data-cat="fullstack react">
+        <span class="tag kind">Full stack · E-commerce</span>
+        <h3>Furniture Store</h3>
+        <p>Full stack shopping app with registration, login, product listing and detail pages, profile update and a cart saved per user. REST APIs in Node and Express with JWT login (2-day token), and a MySQL database. Tested in Postman.</p>
+        <div class="stack"><span>React</span><span>Node.js</span><span>Express</span><span>MySQL</span><span>JWT</span><span>Bootstrap</span></div>
+        <div class="links"><a href="https://github.com/Areesha31/furniture-website">Code</a></div>
+      </article>
+      <article class="card" data-cat="react">
+        <span class="tag kind">React · REST API</span>
+        <h3>Weather App</h3>
+        <p>Live weather dashboard for Lahore. Fetches WeatherAPI data with async/await and shows temperature, condition, humidity and wind speed, with a loading spinner and a dark responsive layout.</p>
+        <div class="stack"><span>React</span><span>Vite</span><span>Bootstrap</span><span>WeatherAPI</span></div>
+        <div class="links"><a href="https://github.com/Areesha31/weather">Code</a></div>
+      </article>
+      <article class="card" data-cat="react">
+        <span class="tag kind">React · REST API</span>
+        <h3>PulseNews</h3>
+        <p>Live news site that pulls top headlines from NewsAPI and renders article cards with image, source, author and date. Dark layout with card hover effects and an animated live badge.</p>
+        <div class="stack"><span>React</span><span>Bootstrap</span><span>NewsAPI</span></div>
+        <div class="links"><a href="https://github.com/Areesha31/news">Code</a></div>
+      </article>
+      <article class="card" data-cat="react web">
+        <span class="tag kind">React · Responsive</span>
+        <h3>Food Dash</h3>
+        <p>Food delivery website with a hero that types its own heading, dish showcase, menu cards with ratings and prices, and a scrollable category bar on small screens.</p>
+        <div class="stack"><span>React</span><span>Vite</span><span>Bootstrap 5</span></div>
+        <div class="links"><a class="live" href="https://fooddash-react.vercel.app/">Live site</a><a href="https://github.com/Areesha31/fooddash-react">Code</a></div>
+      </article>
+      <article class="card" data-cat="web">
+        <span class="tag kind">HTML · CSS · Bootstrap</span>
+        <h3>Food Hut</h3>
+        <p>Multi-section food delivery site with a search bar, special offers, menu categories and app promotion. Food cards have ratings and Order Now buttons.</p>
+        <div class="stack"><span>HTML</span><span>CSS</span><span>Bootstrap 5</span></div>
+        <div class="links"><a class="live" href="https://food-hut-vert.vercel.app/">Live site</a><a href="https://github.com/Areesha31/food-hut">Code</a></div>
+      </article>
+      <article class="card" data-cat="web">
+        <span class="tag kind">HTML · CSS</span>
+        <h3>Village Chef</h3>
+        <p>Restaurant landing page with a hero, call-to-action and customer reviews. Built with CSS Grid, Flexbox and media queries for desktop, tablet and mobile.</p>
+        <div class="stack"><span>HTML</span><span>CSS Grid</span><span>Flexbox</span></div>
+        <div class="links"><a class="live" href="https://village-chef.vercel.app/">Live site</a><a href="https://github.com/Areesha31/Village-chef">Code</a></div>
+      </article>
+      <article class="card" data-cat="web">
+        <span class="tag kind">HTML · CSS</span>
+        <h3>Responsive Web Layout</h3>
+        <p>Mobile-first page with a card grid that grows from one to three columns, and a mobile menu built with CSS only, no JavaScript.</p>
+        <div class="stack"><span>HTML</span><span>CSS</span><span>Mobile first</span></div>
+        <div class="links"><a class="live" href="https://task-2-areesha-shareef-project2-res.vercel.app/">Live site</a><a href="https://github.com/Areesha31/task-2-Areesha-Shareef">Code</a></div>
+      </article>
+      <article class="card" data-cat="web">
+        <span class="tag kind">Vanilla JavaScript</span>
+        <h3>Interactive Web Elements</h3>
+        <p>Like counter, dynamic image gallery, FAQ accordion and a dark mode toggle driven by CSS custom properties. Everything updates without a page reload.</p>
+        <div class="stack"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        <div class="links"><a class="live" href="https://task-3-areesha-shareef-project3-int.vercel.app/">Live site</a><a href="https://github.com/Areesha31/task-3-Areesha-Shareef">Code</a></div>
+      </article>
+      <article class="card" data-cat="web">
+        <span class="tag kind">Vanilla JavaScript</span>
+        <h3>Signup Form Validation</h3>
+        <p>Signup form that validates name, email and passwords as you type with regular expressions. Clear error and success states, plus labels and ARIA attributes for accessibility.</p>
+        <div class="stack"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>ARIA</span></div>
+        <div class="links"><a class="live" href="https://task-4-areesha-shareef-project4-for.vercel.app/">Live site</a><a href="https://github.com/Areesha31/task-4-Areesha-Shareef">Code</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="stack">
+  <div class="wrap">
+    <div class="sec-head"><h2>Skills</h2><span class="tag">/skills</span></div>
+    <div class="skills">
+      <div class="skill"><h3>Languages</h3><div class="pills"><span>JavaScript</span><span>HTML</span><span>CSS</span></div></div>
+      <div class="skill"><h3>Frontend</h3><div class="pills"><span>React.js</span><span>Bootstrap</span><span>Responsive design</span></div></div>
+      <div class="skill"><h3>Backend</h3><div class="pills"><span>Node.js</span><span>Express.js</span><span>REST API design</span><span>JWT authentication</span><span>Middleware</span><span>Error handling</span></div></div>
+      <div class="skill"><h3>Database</h3><div class="pills"><span>MongoDB</span><span>MySQL</span></div></div>
+      <div class="skill"><h3>Tools</h3><div class="pills"><span>Git</span><span>GitHub</span><span>Postman</span><span>Vercel</span><span>Firebase</span><span>npm</span><span>VS Code</span></div></div>
+      <div class="skill"><h3>Ways of working</h3><div class="pills"><span>Agile sprints</span><span>Code reviews</span><span>Deployment</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="experience">
+  <div class="wrap">
+    <div class="sec-head"><h2>Experience</h2><span class="tag">/experience</span></div>
+    <ol class="tl">
+      <li>
+        <div class="when">Jun 2026 – Aug 2026</div>
+        <div>
+          <h3>Full Stack Web Development Intern</h3>
+          <div class="org">Ebryx Private Limited, Lahore</div>
+          <ul>
+            <li>Designed user-friendly, responsive front-end interfaces with React.js, HTML, CSS and Bootstrap.</li>
+            <li>Wrote server-side logic with Node.js and Express.js.</li>
+            <li>Worked with MySQL and MongoDB databases to support full stack features.</li>
+            <li>Took part in code reviews, sprint meetings and deployment activities.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="when">Jul 2025 – Aug 2025</div>
+        <div>
+          <h3>Frontend Development Virtual Intern</h3>
+          <div class="org">DecodeLabs, virtual internship</div>
+          <ul>
+            <li>Built a static page with HTML and CSS, using CSS Grid and Flexbox.</li>
+            <li>Made the layout responsive across desktop, tablet and mobile with media queries.</li>
+            <li>Added JavaScript features: like counter, image gallery, FAQ accordion and dark mode toggle.</li>
+            <li>Created a signup form with real-time validation and clear error messages.</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="education">
+  <div class="wrap">
+    <div class="sec-head"><h2>Education</h2><span class="tag">/education</span></div>
+    <div class="edu">
+      <div class="box">
+        <span class="tag">2023 – 2027</span>
+        <h3>BS Information Technology</h3>
+        <p>University of Education, Lahore</p>
+        <span class="cg">CGPA 3.01 / 4.00</span>
+      </div>
+      <div class="box">
+        <span class="tag">Certification · 2026</span>
+        <h3>JavaScript Full Stack (MERN)</h3>
+        <p>NAVTTC, Corvit Systems</p>
+        <span class="cg">English · Urdu</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's build<br>something<em>.</em></h2>
+      <p>I am open to junior full stack roles and internships. Send me an email and I will reply as soon as I can.</p>
+    </div>
+    <ul>
+      <li><a href="mailto:areshashareef9090@gmail.com"><span>email</span><span>areshashareef9090@gmail.com</span></a></li>
+      <li><div><span>phone</span><span>+92 321 4534103</span></div></li>
+      <li><a href="https://github.com/Areesha31"><span>github</span><span>github.com/Areesha31</span></a></li>
+      <li><a href="https://linkedin.com/in/areesha-shareef-6b84103a9"><span>linkedin</span><span>areesha-shareef-6b84103a9</span></a></li>
+      <li><div><span>location</span><span>Lahore, Pakistan</span></div></li>
+    </ul>
+  </div>
+  <div class="wrap foot">© 2026 Areesha Shareef · Built with HTML, CSS and a little JavaScript</div>
+</section>
+</main>
+
+<script src="script.js" defer></script>
+</body>
+</html>
